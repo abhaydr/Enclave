@@ -1,6 +1,6 @@
 # Release signing
 
-Haven's GitHub `v0.1.4` release notes disclose that its APK was signed with a local
+Enclave's GitHub `v0.1.4` release notes disclose that its APK was signed with a local
 debug keystore for testing. That key is not included in this repository, and a
 debug signing key is not a reliable update identity for future releases.
 
@@ -9,7 +9,7 @@ The SHA-256 certificate digest of the published `v0.1.4` APK is
 This identifies that APK's Android Debug certificate; it does not establish a
 stable production signing identity for later releases.
 
-Version `0.1.5` is signed with the new Haven release key. Its certificate SHA-256
+Version `0.1.5` is signed with the new Enclave release key. Its certificate SHA-256
 is `3f041588698bcd386a9f9bc0ab06ef0cf6b32f226e1cb53510a48bbb3f6cfef5`.
 This key does not match the published `v0.1.4` APK. Users upgrading from `v0.1.4`
 must uninstall it before installing `v0.1.5`; Android will reject an in-place

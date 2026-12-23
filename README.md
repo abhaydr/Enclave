@@ -1,18 +1,18 @@
-Haven
-=====
+Enclave
+=======
 
-[![Android CI](https://github.com/Kenneth-Cho-InfoSec/Haven/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Kenneth-Cho-InfoSec/Haven/actions/workflows/android-ci.yml)
+[![Android CI](https://github.com/abhaydr/HavenX/actions/workflows/android-ci.yml/badge.svg)](https://github.com/abhaydr/HavenX/actions/workflows/android-ci.yml)
 ![Platform](https://img.shields.io/badge/platform-Android-green)
-![Language](https://img.shields.io/badge/language-Java-blue)
+![Language](https://img.shields.io/badge/language-Java%20%7C%20Kotlin-blue)
 ![License](https://img.shields.io/badge/license-GPLv3-informational)
 
 <p align="center">
-  <img src="docs/images/haven-icon.png" alt="Haven app icon" width="128" />
+  <img src="docs/images/haven-icon.png" alt="Enclave app icon" width="128" />
 </p>
 
-Haven is a Free and Open-Source Android Work Profile isolation app. It is a modernized fork in the Shelter / Island lineage, focused on maintaining the practical app-isolation workflow while bringing the codebase up to date with current Android security expectations, modern build tooling, and a Material Design 3 Expressive UI.
+Enclave is a Free and Open-Source, **Work Profile–only** Android isolation app. It is forked from Haven / Shelter / Island and intentionally omits the bundled home launcher, experience-mode switcher, RSS feed, weather, and launcher-only permissions introduced in upstream Haven 1.0.0.
 
-Haven lets you install, clone, freeze, and run apps inside a managed Work Profile so they stay separate from your main profile. This fork uses the application id `io.github.kennethchoinfosec.haven`, so it installs as a separate app and does not upgrade or replace existing installs of Shelter, Island, or other Work Profile managers.
+Enclave lets you install, clone, freeze, and run apps inside a managed Work Profile so they stay separate from your main profile. It uses the application id `app.abhaydr.enclave`, so it installs side-by-side without replacing Haven, Shelter, or Island.
 
 Case Study
 ==========

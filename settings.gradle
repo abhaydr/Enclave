@@ -14,6 +14,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = 'Haven'
+rootProject.name = 'Enclave'
 
 include ':app'

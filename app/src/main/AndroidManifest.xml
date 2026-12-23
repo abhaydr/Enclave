@@ -27,9 +27,9 @@
     <uses-permission android:name="android.permission.NFC" />
 
     <permission
-        android:name="io.github.kennethchoinfosec.haven.permission.INTERNAL_PROFILE_IPC"
+        android:name="app.abhaydr.enclave.permission.INTERNAL_PROFILE_IPC"
         android:protectionLevel="signature" />
-    <uses-permission android:name="io.github.kennethchoinfosec.haven.permission.INTERNAL_PROFILE_IPC" />
+    <uses-permission android:name="app.abhaydr.enclave.permission.INTERNAL_PROFILE_IPC" />
 
     <application
         android:name=".HavenApplication"
@@ -68,24 +68,24 @@
             android:excludeFromRecents="true"
             android:launchMode="singleTask"
             android:theme="@style/Theme.Haven.Translucent.NoTitleBar"
-            android:permission="io.github.kennethchoinfosec.haven.permission.INTERNAL_PROFILE_IPC"
+            android:permission="app.abhaydr.enclave.permission.INTERNAL_PROFILE_IPC"
             android:exported="true">
             <intent-filter>
-                <action android:name="io.github.kennethchoinfosec.haven.action.FINALIZE_PROVISION" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.START_SERVICE" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.TRY_START_SERVICE" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.INSTALL_PACKAGE" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.UNINSTALL_PACKAGE" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.UNFREEZE_AND_LAUNCH" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.PUBLIC_UNFREEZE_AND_LAUNCH" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.PUBLIC_FREEZE_ALL" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.FREEZE_ALL_IN_LIST" />
+                <action android:name="app.abhaydr.enclave.action.FINALIZE_PROVISION" />
+                <action android:name="app.abhaydr.enclave.action.START_SERVICE" />
+                <action android:name="app.abhaydr.enclave.action.TRY_START_SERVICE" />
+                <action android:name="app.abhaydr.enclave.action.INSTALL_PACKAGE" />
+                <action android:name="app.abhaydr.enclave.action.UNINSTALL_PACKAGE" />
+                <action android:name="app.abhaydr.enclave.action.UNFREEZE_AND_LAUNCH" />
+                <action android:name="app.abhaydr.enclave.action.PUBLIC_UNFREEZE_AND_LAUNCH" />
+                <action android:name="app.abhaydr.enclave.action.PUBLIC_FREEZE_ALL" />
+                <action android:name="app.abhaydr.enclave.action.FREEZE_ALL_IN_LIST" />
                 <!-- We need two of these to avoid being prompted with an action chooser dialog -->
                 <!-- When the intent is actually already forwarded to work profile -->
-                <action android:name="io.github.kennethchoinfosec.haven.action.START_FILE_SHUTTLE" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.START_FILE_SHUTTLE_2" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.SYNCHRONIZE_PREFERENCE" />
-                <action android:name="io.github.kennethchoinfosec.haven.action.PACKAGEINSTALLER_CALLBACK" />
+                <action android:name="app.abhaydr.enclave.action.START_FILE_SHUTTLE" />
+                <action android:name="app.abhaydr.enclave.action.START_FILE_SHUTTLE_2" />
+                <action android:name="app.abhaydr.enclave.action.SYNCHRONIZE_PREFERENCE" />
+                <action android:name="app.abhaydr.enclave.action.PACKAGEINSTALLER_CALLBACK" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
@@ -121,8 +121,8 @@
 
         <!-- A FileProvider that proxies opened Fd from the other profile -->
         <provider
-            android:name="io.github.kennethchoinfosec.haven.util.FileProviderProxy"
-            android:authorities="io.github.kennethchoinfosec.haven.files"
+            android:name="app.abhaydr.enclave.util.FileProviderProxy"
+            android:authorities="app.abhaydr.enclave.files"
             android:grantUriPermissions="true"
             android:exported="false">
             <meta-data
@@ -132,8 +132,8 @@
 
         <!-- A DocumentsProvider that lists files in another profile -->
         <provider
-            android:name="io.github.kennethchoinfosec.haven.util.CrossProfileDocumentsProvider"
-            android:authorities="io.github.kennethchoinfosec.haven.documents"
+            android:name="app.abhaydr.enclave.util.CrossProfileDocumentsProvider"
+            android:authorities="app.abhaydr.enclave.documents"
             android:grantUriPermissions="true"
             android:permission="android.permission.MANAGE_DOCUMENTS"
             android:exported="true"
