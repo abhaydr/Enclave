@@ -5,7 +5,7 @@
 ![Language](https://img.shields.io/badge/language-Java%20%7C%20Kotlin-blue)
 ![License](https://img.shields.io/badge/license-GPLv3-informational)
 
-> **Why this fork was created:** Enclave was created to maintain a dedicated, lightweight Android app focused solely on **Work Profile isolation**—small codebase, minimal permissions, and clear security boundaries.
+> **Why this fork was created:** Upstream Haven bundled a home launcher into the Work Profile app. Enclave was created to keep things strictly focused on **Work Profile isolation**—small codebase, minimal permissions, and clear security boundaries.
 >
 > **Goals:**
 > - Keep Enclave strictly focused on **Work Profile isolation** (`app.abhaydr.enclave`).
