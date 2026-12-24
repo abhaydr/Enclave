@@ -1,7 +1,7 @@
 Enclave
 =======
 
-[![Android CI](https://github.com/abhaydr/HavenX/actions/workflows/android-ci.yml/badge.svg)](https://github.com/abhaydr/HavenX/actions/workflows/android-ci.yml)
+[![Android CI](https://github.com/abhaydr/Enclave/actions/workflows/android-ci.yml/badge.svg)](https://github.com/abhaydr/Enclave/actions/workflows/android-ci.yml)
 ![Platform](https://img.shields.io/badge/platform-Android-green)
 ![Language](https://img.shields.io/badge/language-Java%20%7C%20Kotlin-blue)
 ![License](https://img.shields.io/badge/license-GPLv3-informational)
