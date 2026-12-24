@@ -1,0 +1,4 @@
+Enclave 0.2.0
+- Initial independent release of Enclave (app.abhaydr.enclave) focused exclusively on Android Work Profile isolation.
+- Updated Gradle toolchain (AGP 9.5.2, Gradle 9.9.2, Kotlin 2.4.21), minSdk 28, and targetSdk 37.
+- Includes managed app restrictions editor, File Shuttle improvements, cross-profile IPC hardening, and updated unit tests.

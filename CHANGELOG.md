@@ -1,8 +1,8 @@
 0.2.0
 ===
 
-- Forked and rebranded to **Enclave** (`app.abhaydr.enclave`) as a Work Profile–only app with **no** bundled home launcher, experience-mode switcher, widgets, RSS feed, weather, or launcher-only permissions.
-- Started from the clean `0.1.5` (`9860140`) baseline and selectively ported non-launcher Work Profile improvements from upstream `1.0.0` (`c5c658a`), including `ManagedRestrictionsDialog`, `FileMeta` / File Shuttle updates, AIDL improvements, and `DummyActivityTest`.
+- Forked and rebranded to **Enclave** (`app.abhaydr.enclave`) as a dedicated Android Work Profile isolation app with a minimal permission footprint.
+- Started from the `0.1.5` (`9860140`) baseline and selectively ported Work Profile improvements from upstream `1.0.0` (`c5c658a`), including `ManagedRestrictionsDialog`, `FileMeta` / File Shuttle updates, AIDL improvements, and `DummyActivityTest`.
 - Upgraded Gradle toolchain to AGP 9.5.2, Gradle 9.9.2, Kotlin 2.4.21, `androidx-core-ktx`, `androidx-profileinstaller`, lifecycle 2.11.1, and `minSdk = 28` (targetSdk 37).
 - Renamed `applicationId`, `namespace`, Java/Kotlin/AIDL packages, signature IPC permission (`INTERNAL_PROFILE_IPC`), cross-profile intent actions, and provider authorities (`.files`, `.documents`) to `app.abhaydr.enclave` for conflict-free side-by-side installs.
 
