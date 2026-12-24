@@ -3,7 +3,7 @@
 [![Android CI](https://github.com/abhaydr/Enclave/actions/workflows/android-ci.yml/badge.svg)](https://github.com/abhaydr/Enclave/actions/workflows/android-ci.yml)
 ![Platform](https://img.shields.io/badge/platform-Android-green)
 ![Language](https://img.shields.io/badge/language-Java%20%7C%20Kotlin-blue)
-![License](https://img.shields.io/badge/license-GPLv3-informational)
+[![License: GPLv3](https://img.shields.io/badge/license-GPLv3-informational)](LICENSE)
 
 > **Why this fork was created:** Upstream Haven bundled a home launcher into the Work Profile app. Enclave was created to keep things strictly focused on **Work Profile isolation**—small codebase, minimal permissions, and clear security boundaries.
 >
@@ -18,8 +18,6 @@
 </p>
 
 Enclave is a Free and Open-Source Android Work Profile isolation app in the Haven / Shelter / Island lineage. It lets you install, clone, freeze, and run apps inside a managed Work Profile so they stay separate from your personal profile.
-
-Website: https://abhaydr.github.io/Enclave/
 
 ## Features
 
@@ -68,12 +66,6 @@ On Windows, use `gradlew.bat` instead of `./gradlew`.
 - Because Enclave uses `app.abhaydr.enclave`, it installs side-by-side and does not inherit data, profile ownership, shortcuts, or permissions from other Work Profile managers.
 - App discovery across profiles requires `QUERY_ALL_PACKAGES`. File Shuttle accesses shared storage paths directly and requires `MANAGE_EXTERNAL_STORAGE`. Both permissions are restricted on Google Play and require policy eligibility review if distributed there.
 - To uninstall Enclave after provisioning, remove the Work Profile in Android Settings first, then uninstall the app normally.
-
-## Source and Issues
-
-- Source: https://github.com/abhaydr/Enclave
-- Issues: https://github.com/abhaydr/Enclave/issues
-- Website: https://abhaydr.github.io/Enclave/
 
 ## License
 
